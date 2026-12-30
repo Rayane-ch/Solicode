@@ -3,7 +3,7 @@
 $host = '127.0.0.1';
 $dbname = 'blog_n1';
 $username = 'root';
-$password = 'saad';
+$password = 'test';
 
 try
 {
