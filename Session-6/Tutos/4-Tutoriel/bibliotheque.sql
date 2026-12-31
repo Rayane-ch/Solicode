@@ -1,4 +1,4 @@
-
+DROP DATABASE IF EXISTS bibliotheque;
 create database bibliotheque;
 use bibliotheque;
 
@@ -17,11 +17,11 @@ create table livres (
 	prix decimal(6,2),
 	disponible boolean,
 	categorie_id INT,
-	foreign key (categorie_id) references categorie(id)
+	foreign key (categorie_id) references categories(id)
 );
 
 insert into categories (nom, description) values
-('description', 'Livres sur la programmation'),
+('Informatique', 'Livres sur la programmation'),
 ('Roman', 'Romans et littérature'),
 ('Science', 'Livres scientifiques');
 
